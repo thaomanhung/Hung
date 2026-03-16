@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Hùng Bio</title>
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg,#111,#333);
+    color:white;
+    text-align:center;
+    padding:40px;
+}
+
+.profile{
+    margin-bottom:20px;
+}
+
+.avatar{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    border:3px solid white;
+}
+
+.name{
+    font-size:28px;
+    margin-top:10px;
+}
+
+.bio{
+    color:#ccc;
+    margin-bottom:30px;
+}
+
+.link{
+    display:block;
+    background:white;
+    color:black;
+    padding:12px;
+    margin:10px auto;
+    width:250px;
+    border-radius:10px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.link:hover{
+    background:#00ffcc;
+}
+</style>
+</head>
+
+<body>
+
+<div class="profile">
+<img class="avatar" src="https://uploads.onecompiler.io/44g2daz6n/44gg243rf/IMG_3901.jpeg">
+<div class="name">Hùng ⚡</div>
+<div class="bio">
+Tech | DIY | Ideas <br>
+Make something cool every day.
+</div>
+</div>
+
+<a class="link" href="https://www.facebook.com/share/1E7fpTYYaN/?mibextid=wwXIfr">Facebook</a>
+<a class="link" href="#">TikTok</a>
+<a class="link" href="#">YouTube</a>
+<a class="link" href="#">GitHub</a>
+
+</body>
+</html>
